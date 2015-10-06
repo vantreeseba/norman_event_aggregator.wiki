@@ -43,4 +43,3 @@ Event Aggregator
   - Where does data come from?
     - Venue?
     - Band?
-    - 
