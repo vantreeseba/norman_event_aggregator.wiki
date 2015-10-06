@@ -1,0 +1,46 @@
+Welcome to the norman_event_aggregator wiki!
+
+Event Aggregator
+
+- Users
+  - Sign in
+    - facebook
+    - google
+    - twitter
+  - Data
+    - Friends
+  - What kinds of users?
+    - bands
+    - venues
+    - users
+- App
+  - Android/IOS
+  - Allow adding events to calender when selected
+  - Show events based on recommendations
+- WebApp
+  - Show calender of events that are fit filter
+- API
+  - Worker/Cleaner/External services interact with this to create events
+  - Get events
+    - By filter
+    - By network/people followed
+    - By band 
+    - By venue followed
+    - By Recommended
+      - Build recommendations somehow?
+        - through similar tags?
+        - data  bro.
+- Workers
+  - Pull files from static file server, run them, shove stuff into mongo/queue
+- Static file server
+  - Serves scraper and cleaner modules
+- admin panel
+  - See status of system
+  - admin stuff
+- command
+  - Sends scraper commands
+- Other concerns
+  - Where does data come from?
+    - Venue?
+    - Band?
+    - 
